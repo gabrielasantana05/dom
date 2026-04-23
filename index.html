@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My JavaScript Page</title>
+</head>
+<body>
+
+<h1>My JavaScript Page</h1>
+
+<!-- REQUIRED paragraph -->
+<p id="message">This is the original text.</p>
+
+<!-- Button click requirement -->
+<button onclick="changeText()">Click Me</button>
+
+<!-- Alert button -->
+<button onclick="showAlert()">Alert</button>
+
+<!-- Hover box requirement -->
+<div id="box"
+     onmouseover="hoverBox()"
+     onmouseout="resetBox()"
+     style="width:200px; height:100px; background-color: rgb(62, 178, 207);">
+</div>
+
+<br><br>
+
+<!-- Typing input -->
+<input type="text" id="typingBox">
+
+<p id="liveText"></p>
+
+<script src="dom.js"></script>
+
+</body>
+</html>
